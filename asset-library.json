@@ -1,0 +1,20 @@
+
+{
+  "version": "1.0",
+  "ai_image_generation_enabled": false,
+  "providers": [
+    "WIKIMEDIA_COMMONS",
+    "WORDPRESS_PHOTOS"
+  ],
+  "required_image_slots": [
+    "hero_image",
+    "service_image_1",
+    "service_image_2",
+    "service_image_3",
+    "gallery_image_1",
+    "gallery_image_2",
+    "gallery_image_3",
+    "about_image"
+  ],
+  "industries": {}
+}
