@@ -1137,7 +1137,100 @@
       "complete": true,
       "minimum_image_count": 3,
       "maximum_image_count": 8
+    },
+    "handyman": {
+      "industry_key": "handyman",
+      "images": {
+        "service_image_2": {
+          "image_id": "WIKIMEDIA-147949195",
+          "industry_key": "handyman",
+          "image_slot": "service_image_2",
+          "title": "Hand-tool set with bits and accessories arranged on a white surface..jpg",
+          "image_url": "https://raw.githubusercontent.com/Akselilaitila/ai-website-demo-assets/main/images/handyman-service-image-2-wikimedia-147949195-e614.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hand-tool_set_with_bits_and_accessories_arranged_on_a_white_surface..jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hand-tool_set_with_bits_and_accessories_arranged_on_a_white_surface..jpg",
+          "source": "WIKIMEDIA_COMMONS",
+          "creator": "Wilfredo Rodríguez (Wilfredor)",
+          "license": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hand-tool_set_with_bits_and_accessories_arranged_on_a_white_surface..jpg",
+          "attribution_required": false,
+          "width": 1920,
+          "height": 1446,
+          "file_name": "handyman-service-image-2-wikimedia-147949195-e614.jpg",
+          "file_path": "images/handyman-service-image-2-wikimedia-147949195-e614.jpg",
+          "file_size_bytes": 482066,
+          "github_repository": "Akselilaitila/ai-website-demo-assets",
+          "github_branch": "main",
+          "github_sha": "47392b51ef9242fc61a96cda02a2ae0bec007e8f",
+          "github_commit_sha": "ee072090a6bcb6cafc8f66237c9191460e50324e",
+          "github_html_url": "https://github.com/Akselilaitila/ai-website-demo-assets/blob/main/images/handyman-service-image-2-wikimedia-147949195-e614.jpg",
+          "final_score": 88,
+          "ai_review": {
+            "review_id": "I10",
+            "industry_score": 9,
+            "professionalism_score": 9,
+            "visual_quality_score": 9,
+            "composition_score": 8,
+            "visible_brand": false,
+            "visible_watermark": false,
+            "identifiable_people": false,
+            "other_visible_rights_risk": false,
+            "unsafe_content": false,
+            "suitable_slots": [
+              "service_image_2",
+              "gallery_image_2"
+            ],
+            "approved": true,
+            "reason": "A clear, neatly arranged assortment of general-purpose hand tools directly represents handyman tools and is professionally presented."
+          },
+          "source_verified": true,
+          "license_source_verified": true,
+          "quality_verified": true,
+          "visual_risk_check_passed": true,
+          "download_verified": true,
+          "storage_verified": true,
+          "rights_verified": true,
+          "approved": true,
+          "publish_allowed": true,
+          "images_are_illustrative": true,
+          "customer_replaceable": true,
+          "image_origin": "STOCK_PHOTO",
+          "upload_status": "UPLOAD_VERIFIED",
+          "stored_at": "2026-12-15T12:13:55.722Z",
+          "description": "On a white background, a toolkit is arranged in neat rows with black-and-yellow handles: driver bits and sockets, electrical tape, drill bits; on the left metric combination wrenches and an L-Allen key; in the center a claw hammer, groove-joint pliers, cutting and long-nose pliers, a socket adapter, adjustable wrench, wire stripper, ratchet with extension and socket, tape measure, retractable utility knife, and a ratcheting screwdriver; at the bottom two spring clamps, two spirit levels, and several flat and Phillips screwdrivers plus another Allen key; everything laid out for screwing, cutting, clamping, measuring, and drilling.",
+          "categories": "Tools|CC-Zero|Self-published work|Media created with Nikon Z7ii provided by the Quebec WikiClub|Studio photography by Wilfredor|Tools by Wilfredor|Next QI Nominations by Wilfredor",
+          "matched_queries": [
+            "hand tools"
+          ],
+          "matched_topics": [
+            "handyman tools"
+          ],
+          "metadata_relevance_passed": true,
+          "attribution": "",
+          "rights_verification_scope": "AUTOMATED_CC0_SOURCE_AND_VISUAL_CHECK",
+          "third_party_rights_independently_verified": false,
+          "approval_policy": "LOW_RISK_WIKIMEDIA_CC0_DEMO_USE",
+          "approved_at": "2026-12-15T12:13:56.311Z"
+        }
+      },
+      "created_at": "2026-12-15T12:13:56.311Z",
+      "approved_image_count": 1,
+      "missing_image_slots": [
+        "hero_image",
+        "service_image_1",
+        "service_image_3",
+        "gallery_image_1",
+        "gallery_image_2",
+        "gallery_image_3",
+        "about_image"
+      ],
+      "ready": false,
+      "complete": false,
+      "minimum_image_count": 8,
+      "maximum_image_count": 8,
+      "updated_at": "2026-12-15T12:13:56.311Z"
     }
   },
-  "updated_at": "2026-12-10T19:29:42.603Z"
+  "updated_at": "2026-12-15T12:13:56.311Z"
 }
